@@ -1,0 +1,65 @@
+.button {
+  background: #34495e;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 500;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button:hover {
+  background: #4a6741;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.button.operator {
+  background: #e67e22;
+  font-weight: 600;
+}
+
+.button.operator:hover {
+  background: #d35400;
+}
+
+.button.clear {
+  background: #e74c3c;
+  font-weight: 600;
+}
+
+.button.clear:hover {
+  background: #c0392b;
+}
+
+.button.equals {
+  background: #27ae60;
+  font-weight: 600;
+}
+
+.button.equals:hover {
+  background: #229954;
+}
+
+.button.zero {
+  grid-column: span 2;
+}
+
+@media (max-width: 480px) {
+  .button {
+    font-size: 1.2rem;
+    padding: 15px;
+    min-height: 50px;
+  }
+}
